@@ -1,0 +1,91 @@
+{
+ "thermal": {
+  "setpoint_C": 90.0,
+  "minutes_to_within_0.5C": 31.8,
+  "overshoot_C": 0.14,
+  "steady_band_C": 0.01,
+  "steady_heater_W": 217.0,
+  "stuck_heater_fault": {
+   "fault_at_h": 1.5,
+   "cutout_trips_after_min": 12.0,
+   "peak_air_C": 112.4,
+   "cutout_C": 110.0
+  }
+ },
+ "slots": {
+  "case_temp_mean_C": 100.2,
+  "case_temp_min_C": 98.0,
+  "case_temp_max_C": 102.8,
+  "spread_C": 4.8
+ },
+ "screening": {
+  "units": 60000,
+  "weak_fraction_assumed": 0.003,
+  "accel_factor_mean": 58.7,
+  "accel_factor_min": 52.5,
+  "accel_factor_max": 66.6,
+  "by_duration": [
+   {
+    "hours": 0,
+    "fallout_pct": 0.0,
+    "weak_units_shipped": 179,
+    "first_year_field_ppm": 2667.0
+   },
+   {
+    "hours": 4,
+    "fallout_pct": 0.09,
+    "weak_units_shipped": 124,
+    "first_year_field_ppm": 1768.0
+   },
+   {
+    "hours": 8,
+    "fallout_pct": 0.12,
+    "weak_units_shipped": 106,
+    "first_year_field_ppm": 1468.0
+   },
+   {
+    "hours": 12,
+    "fallout_pct": 0.13,
+    "weak_units_shipped": 100,
+    "first_year_field_ppm": 1385.0
+   },
+   {
+    "hours": 24,
+    "fallout_pct": 0.17,
+    "weak_units_shipped": 75,
+    "first_year_field_ppm": 1002.0
+   },
+   {
+    "hours": 36,
+    "fallout_pct": 0.2,
+    "weak_units_shipped": 56,
+    "first_year_field_ppm": 701.0
+   },
+   {
+    "hours": 48,
+    "fallout_pct": 0.22,
+    "weak_units_shipped": 49,
+    "first_year_field_ppm": 618.0
+   },
+   {
+    "hours": 72,
+    "fallout_pct": 0.24,
+    "weak_units_shipped": 38,
+    "first_year_field_ppm": 451.0
+   },
+   {
+    "hours": 96,
+    "fallout_pct": 0.25,
+    "weak_units_shipped": 30,
+    "first_year_field_ppm": 368.0
+   }
+  ],
+  "rule": "stop when 1 more hour removes < 5 ppm of first-year failures",
+  "suggested_duration_h": 72
+ },
+ "throughput": {
+  "slots": 30,
+  "cycle_h": 74.5,
+  "modules_per_week": 67
+ }
+}

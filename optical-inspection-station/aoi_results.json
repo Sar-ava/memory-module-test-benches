@@ -1,0 +1,43 @@
+{
+ "image": {
+  "mm_per_px_binned": 0.1,
+  "size_px": [
+   1333,
+   312
+  ]
+ },
+ "test_set": {
+  "good": 400,
+  "per_defect": 40,
+  "defect_types": [
+   "missing_passive",
+   "shifted_dram",
+   "solder_bridge",
+   "tombstone",
+   "finger_scratch",
+   "debris"
+  ]
+ },
+ "roc_auc": 0.9878,
+ "operating_point": {
+  "false_call_pct": 1.0,
+  "detection_pct": 85.4
+ },
+ "detection_by_defect_pct": {
+  "missing_passive": 35.0,
+  "shifted_dram": 97.5,
+  "solder_bridge": 100.0,
+  "tombstone": 100.0,
+  "finger_scratch": 100.0,
+  "debris": 80.0
+ },
+ "missing_passive_by_row_pct": {
+  "top_row_(away_from_fingers)": 35.5,
+  "bottom_row_(next_to_gold_fingers)": 33.3
+ },
+ "good_board_score_p99": 62.5,
+ "throughput": {
+  "seconds_per_tray": 11.3,
+  "modules_per_hour": 953
+ }
+}

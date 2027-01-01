@@ -1,0 +1,72 @@
+{
+ "inrush_peak_A": {
+  "none (hard switch)": 218.2,
+  "0.5 ms": 12.1,
+  "2 ms": 3.7,
+  "5 ms": 2.0
+ },
+ "inrush_limit_A": 6.0,
+ "inrush_note": "ramp chosen: 2 ms, which should keep the peak under the per-slot current limit",
+ "thermal_cycle": {
+  "on_s": 60.0,
+  "off_s": 60.0,
+  "module_swing_K": 23.0,
+  "module_peak_C": 59.5
+ },
+ "test": {
+  "units": 16,
+  "cycles": 20000,
+  "days": 27.8,
+  "failures": 9,
+  "weibull_beta": 2.25,
+  "beta_90pct": [
+   1.51,
+   4.57
+  ],
+  "weibull_eta_cycles": 22124,
+  "eta_90pct": [
+   17451,
+   29899
+  ],
+  "B10_cycles": 8144,
+  "B10_90pct": [
+   4980,
+   13338
+  ],
+  "median_warning_before_hard_open_cycles": 910,
+  "assumed_true": {
+   "beta": 2.5,
+   "eta_cycles": 26000.0
+  }
+ },
+ "field": {
+  "field_swing_K": 15.0,
+  "cycles_per_day": 3.0,
+  "accel_factor": 2.34,
+  "B10_years": 17.4,
+  "B10_years_90pct": [
+   10.7,
+   28.6
+  ]
+ },
+ "sample_size": {
+  "8": {
+   "beta_5_95pct": [
+    1.2,
+    8.43
+   ]
+  },
+  "16": {
+   "beta_5_95pct": [
+    1.54,
+    5.07
+   ]
+  },
+  "32": {
+   "beta_5_95pct": [
+    1.77,
+    3.95
+   ]
+  }
+ }
+}

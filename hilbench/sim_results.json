@@ -1,0 +1,146 @@
+{
+ "units": 500,
+ "true_defective": 94,
+ "flagged": 94,
+ "escapes": 1,
+ "false_calls": 1,
+ "detection_rate_pct": 98.94,
+ "first_pass_yield_pct": 81.2,
+ "sim_test_time_s": {
+  "mean": 86.82,
+  "p95": 89.86
+ },
+ "vdd_cpk_good_units": 1.81,
+ "by_defect": {
+  "none": {
+   "units": 399,
+   "flagged": 0,
+   "tests": {}
+  },
+  "ts_offset": {
+   "units": 16,
+   "flagged": 13,
+   "tests": {
+    "temp_sensors": 13
+   }
+  },
+  "vpp_low": {
+   "units": 19,
+   "flagged": 18,
+   "tests": {
+    "rail_VPP": 18
+   }
+  },
+  "spd_crc_bad": {
+   "units": 16,
+   "flagged": 16,
+   "tests": {
+    "spd_crc": 16
+   }
+  },
+  "high_leakage": {
+   "units": 21,
+   "flagged": 18,
+   "tests": {
+    "idle_current": 18
+   }
+  },
+  "vdd_trim_high": {
+   "units": 13,
+   "flagged": 13,
+   "tests": {
+    "rail_VDD": 13
+   }
+  },
+  "ts1_missing": {
+   "units": 9,
+   "flagged": 9,
+   "tests": {
+    "i2c_scan": 9
+   }
+  },
+  "pmic_no_uvlo_flag": {
+   "units": 7,
+   "flagged": 7,
+   "tests": {
+    "pmic_uvlo_flag": 7
+   }
+  }
+ },
+ "bench_self_test_v1_no_vin_readback": {
+  "SHORT_VDD": {
+   "detected": true,
+   "failing_tests": [
+    "idle_current",
+    "rail_VDD"
+   ]
+  },
+  "OPEN_VPP": {
+   "detected": true,
+   "failing_tests": [
+    "rail_VPP"
+   ]
+  },
+  "SDA_STUCK_LOW": {
+   "detected": true,
+   "failing_tests": [
+    "i2c_scan",
+    "spd_crc"
+   ]
+  },
+  "VIN_DROOP_4V4": {
+   "detected": false,
+   "failing_tests": []
+  }
+ },
+ "bench_self_test_v2": {
+  "SHORT_VDD": {
+   "detected": true,
+   "failing_tests": [
+    "idle_current",
+    "rail_VDD"
+   ]
+  },
+  "OPEN_VPP": {
+   "detected": true,
+   "failing_tests": [
+    "rail_VPP"
+   ]
+  },
+  "SDA_STUCK_LOW": {
+   "detected": true,
+   "failing_tests": [
+    "i2c_scan",
+    "spd_crc"
+   ]
+  },
+  "VIN_DROOP_4V4": {
+   "detected": true,
+   "failing_tests": [
+    "vin_readback"
+   ]
+  }
+ },
+ "escape_units": [
+  [
+   "SN0139",
+   "vpp_low"
+  ]
+ ],
+ "false_call_units": [
+  [
+   "SN0291",
+   "ts_offset",
+   [
+    "temp_sensors"
+   ]
+  ]
+ ],
+ "repeatability": {
+  "n": 30,
+  "mean_V": 1.0999916076660157,
+  "sigma_mV": 0.4628420664436305,
+  "pct_of_tolerance_6sigma": 4.207655149487547
+ },
+ "wall_clock_s": 0.17
+}
